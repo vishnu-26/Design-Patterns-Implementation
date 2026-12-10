@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="beeb0447-a1d5-4296-bd38-8681606a3665" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Circuit Breaker.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CircuitBreaker.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.269303975153159" />
+      <entry key="MS500" value="2.3134624779876387" />
+      <entry key="S2" value="2.799019087897018" />
+      <entry key="S5" value="3.212376824856369" />
+      <entry key="S10" value="6.330099713527737" />
+      <entry key="S30" value="22.23939132870497" />
+      <entry key="S60" value="33.510471217933265" />
+      <entry key="M2" value="41.623719610648344" />
+      <entry key="M5" value="49.181301477821044" />
+      <entry key="M10" value="59.72613723275176" />
+      <entry key="M15" value="72.15295318078957" />
+      <entry key="M30" value="107.24730158953237" />
+      <entry key="H1" value="150.48033522255292" />
+      <entry key="H2" value="187.0337235536726" />
+      <entry key="H4" value="211.3253473642752" />
+      <entry key="D1" value="235.62545406562398" />
+      <entry key="W1" value="240.22089804735847" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.1720262701665498E-158" />
+      <entry key="S5" value="7.135584161478862E-64" />
+      <entry key="S10" value="3.236582818141297E-32" />
+      <entry key="S30" value="4.821042364217506E-11" />
+      <entry key="S60" value="9.984445795205172E-6" />
+      <entry key="M2" value="0.005894335031693929" />
+      <entry key="M5" value="0.5237454259348289" />
+      <entry key="M10" value="3.3186148231805013" />
+      <entry key="M15" value="6.815786065080944" />
+      <entry key="M30" value="15.40703677974244" />
+      <entry key="H1" value="24.45940079357613" />
+      <entry key="H2" value="31.415609940994422" />
+      <entry key="H4" value="35.81142612238448" />
+      <entry key="D1" value="40.07303564224812" />
+      <entry key="W1" value="40.865948552972476" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.2426963679092393" />
+      <entry key="MS500" value="2.3030463979586275" />
+      <entry key="S2" value="2.7958068071518203" />
+      <entry key="S5" value="3.2107782567468863" />
+      <entry key="S10" value="6.327395828331375" />
+      <entry key="S30" value="22.23368503227989" />
+      <entry key="S60" value="33.50556278581767" />
+      <entry key="M2" value="41.626082683168995" />
+      <entry key="M5" value="49.69472456733147" />
+      <entry key="M10" value="63.011822114254066" />
+      <entry key="M15" value="78.91905738772833" />
+      <entry key="M30" value="122.59031642371615" />
+      <entry key="H1" value="174.88510278834863" />
+      <entry key="H2" value="218.41296029898857" />
+      <entry key="H4" value="247.11567352955015" />
+      <entry key="D1" value="275.69449767157516" />
+      <entry key="W1" value="281.0862636142404" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NHqIvJbFq1Qs2MonvYVROrI6c0" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.CircuitBreaker.executor": "Run",
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "editor.preferences.fonts.default"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2df11533d9fe-intellij.indexing.shared.core-IU-262.11879.100" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.11879.100" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="beeb0447-a1d5-4296-bd38-8681606a3665" name="Changes" comment="" />
+      <created>1796914268281</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796914268281</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
